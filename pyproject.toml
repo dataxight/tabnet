@@ -3,7 +3,7 @@ name = "pytorch_tabnet"
 version = "4.1.0"
 description = "PyTorch implementation of TabNet"
 authors = []
-requires-python = ">=3.13"
+requires-python = ">=3.10"
 readme = "README.md"
 keywords = [
     "tabnet",
